@@ -1,0 +1,10 @@
+Iniciando resumen diario de correos a las 2026-03-25 23:03:44.594018
+/root/.openclaw/workspace/daily-email-summary.py:117: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  seconds_ago = int(datetime.utcnow().timestamp() - last_timestamp)
+Buscando correos con query: newer_than:172814s
+Encontrados 0 mensajes nuevos
+No hay mensajes nuevos.
+/root/.openclaw/workspace/daily-email-summary.py:84: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  state["last_run"] = datetime.utcnow().isoformat() + 'Z'
+/root/.openclaw/workspace/daily-email-summary.py:85: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  state["last_run_timestamp"] = datetime.utcnow().timestamp()

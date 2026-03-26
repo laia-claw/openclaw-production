@@ -1,0 +1,36 @@
+Informe tecnológico diario - 2026-03-26
+Generado automáticamente por Laia (asistente personal)
+Hora de generación: 05:15 UTC
+
+# Informe Diario de Tecnología - 2026-03-26
+
+## 1. GitHub Trending (Repositorios Destacados)
+
+*   **mvanhorn/last30days-skill**: Habilidad de agente IA que investiga cualquier tema en Reddit, X, YouTube, HN, Polymarket y la web, luego sintetiza un resumen fundamentado.
+*   **bytedance/deer-flow**: Plataforma de SuperAgent de código abierto que investiga, programa y crea. Con la ayuda de sandboxes, memorias, herramientas, habilidades, subagentes y puerta de enlace de mensajes, maneja diferentes niveles de tareas que podrían tomar de minutos a horas.
+*   **BerriAI/litellm**: SDK de Python y servidor proxy (AI Gateway) para llamar a más de 100 APIs de LLM en formato OpenAI (o nativo), con seguimiento de costos, protecciones, balanceo de carga y registro.
+*   **pascalorg/editor**: Crea y comparte proyectos arquitectónicos en 3D.
+*   **letta-ai/claude-subconscious**: Da un subconsciente a Claude Code.
+*   **ruvnet/ruflo**: La principal plataforma de orquestación de agentes para Claude. Despliega enjambres de multiagentes inteligentes, coordina flujos de trabajo autónomos y construye sistemas de IA conversacional.
+*   **Crosstalk-Solutions/project-nomad**: Project N.O.M.A.D. es una computadora de supervivencia autónoma y offline equipada con herramientas críticas, conocimiento e IA para mantenerte informado y empoderado en cualquier momento y lugar.
+*   **ruvnet/RuView**: π RuView: WiFi DensePose convierte señales WiFi comerciales en estimación de postura humana en tiempo real, monitoreo de signos vitales y detección de presencia, todo sin un solo píxel de video.
+*   **supermemoryai/supermemory**: Motor de memoria y aplicación extremadamente rápida y escalable. La API de memoria para la era de la IA.
+*   **FujiwaraChoki/MoneyPrinterV2**: Automatiza el proceso de ganar dinero en línea.
+
+## 2. Noticias Tecnológicas y de IA (Últimas 24h)
+
+*   **Intel y LG Display podrían haber superado a Apple y Qualcomm con la mejor autonomía de batería en portátiles** (The Verge)
+*   **Los Sonos Ace tienen un 25% de descuento en la Gran Venta de Primavera de Amazon** (The Verge)
+*   **Las mejores ofertas que hemos encontrado en la Gran Venta de Primavera de Amazon (hasta ahora)** (The Verge)
+*   **El inflador de neumáticos portátil Fanttik X9 Pro baja a su mejor precio en meses** (The Verge)
+*   **Meta despide a cientos de empleados mientras invierte fuertemente en IA** (The Verge)
+*   **Spotify permite a los artistas aprobar manualmente los lanzamientos para combatir las falsificaciones de IA** (The Verge)
+*   **El nuevo portátil gaming Razer Blade 16 tiene un chip Intel Panther Lake y RAM muy rápida** (The Verge)
+*   **La sorpresa Nex Playground es la última consola en recibir un aumento de precio** (The Verge)
+*   **Las grandes apuestas de Disney en el metaverso y el contenido de IA generado no están yendo bien** (The Verge)
+*   **Woot ofrece más del 20% de descuento en controles y juegos de Switch 2 hoy** (The Verge)
+*   **OpenAI cancela Sora PLUS: Permite que Claude use tu computadora de forma remota con Dispatch** (The Rundown)
+*   **Anthropic da control remoto a Claude PLUS: Libera espacio en tu computadora con Claude** (The Rundown)
+*   **La fábrica de chips de IA 'Terafab' de Elon Musk PLUS: Usa Google Stitch para rediseñar tu sitio web completo** (The Rundown)
+*   **Google apuesta por el 'diseño de vibra' con Stitch PLUS: Genera una auditoría SEO accionable usando esta estrategia de LLM** (The Rundown)
+*   **El gran día de IA de Nvidia en GTC PLUS: Cómo usar Grok para investigación automatizada gratuita** (The Rundown)
